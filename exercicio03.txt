@@ -1,0 +1,3 @@
+Exercício 03 – Computação em Nuvem
+
+Este arquivo foi disponibilizado publicamente para demonstração de armazenamento e acesso via URL.
